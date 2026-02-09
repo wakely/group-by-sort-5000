@@ -1,0 +1,25 @@
+[
+  {
+    "namespace": "groupBySort5000",
+    "functions": [
+      {
+        "name": "init",
+        "type": "function",
+        "description": "Attach key listener to mail:3pane windows to toggle Grouped By Sort with a configurable hotkey.",
+        "parameters": []
+      },
+      {
+        "name": "updateSettings",
+        "type": "function",
+        "description": "Update the hotkey settings from the background script.",
+        "parameters": [
+          {
+            "name": "settings",
+            "type": "object",
+            "description": "The new settings object"
+          }
+        ]
+      }
+    ]
+  }
+]

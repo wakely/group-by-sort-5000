@@ -1,0 +1,20 @@
+{
+  "name": "group-by-sort-5000",
+  "friendly_name": "Group By Sort 5000",
+  "version": "0.1.0",
+  "description": "Configurable hotkey to toggle View → Sort By → Grouped by Sort.",
+  "scripts": {
+    "build": "node build.js",
+    "clean": "node -e \"require('fs').rmSync('dist', {recursive: true, force: true})\""
+  },
+  "keywords": [
+    "thunderbird",
+    "extension",
+    "hotkey"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "archiver": "^7.0.1"
+  }
+}

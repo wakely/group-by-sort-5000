@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "group-by-sort-5000@wakely.org",
+      "strict_min_version": "147.0"
+    }
+  },
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "permissions": [
+    "storage"
+  ],
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "experiment_apis": {
+    "groupBySort5000": {
+      "schema": "experiments/groupbysort/schema.json",
+      "parent": {
+        "scopes": ["addon_parent"],
+        "paths": [["groupBySort5000"]],
+        "script": "experiments/groupbysort/api.js"
+      }
+    }
+  }
+}
