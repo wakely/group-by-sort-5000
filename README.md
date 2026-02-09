@@ -17,11 +17,12 @@ using a configurable hotkey (default: **g**).
 ## Build 
 
 You need to run the build process to generate the manifest and bundle the extension into an `.xpi` file.
-You will need node.js and npm and the node archiver installed.
+You will need node.js and npm installed.  The output will live in the `dist/` directory.
 
 1. 
 ```bash
-node build.js
+npm install
+npm run build
 ```
 
 ## Install 

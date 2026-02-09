@@ -4,6 +4,7 @@
   "version": "0.1.0",
   "description": "Configurable hotkey to toggle View → Sort By → Grouped by Sort.",
   "scripts": {
+    "install-deps": "npm install",
     "build": "node build.js",
     "clean": "node -e \"require('fs').rmSync('dist', {recursive: true, force: true})\""
   },
